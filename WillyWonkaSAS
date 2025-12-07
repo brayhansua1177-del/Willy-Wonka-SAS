@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willy Wonka - Codificación y Productos</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(to bottom, hsl(0, 0%, 100%), #ffffff);
+        }
+
+        /* MENÚ SUPERIOR */
+        header {
+            background-color: #785309;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECCIONES */
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #907f3493;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        /* CARDS DE PRODUCTOS */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.942);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            transition: transform .3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #7c6a32;
+        }
+
+        footer {
+            text-align: center;
+            background: #716234;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENÚ SUPERIOR -->
+    <header>
+        <h1>Willy Wonka</h1>
+        <nav>
+            <a href="Willy Wonka Company.html">Inicio</a>
+            <a href="#codificacion">Codificación</a>
+            <a href="#productos">Productos</a>
+            <a href="#qr">Códigos QR</a>
+        </nav>
+    </header>
+
+    <!-- INTRODUCCIÓN -->
+   <section id="intro" style="padding-top:5px !important; padding-bottom:5px !important;">
+    <h2>Bienvenido al Mundo Mágico de Willy Wonka</h2>
+
+    <p>
+        ¡Prepárate para entrar a un universo donde el chocolate, la creatividad y un toque 
+        de fantasía se mezclan para dar vida a productos únicos!  
+        <br><br>
+        En esta página podrás conocer cómo organizamos nuestro maravilloso mundo chocolatero: 
+        desde la forma en que clasificamos nuestros documentos, hasta los secretos detrás de 
+        cada una de nuestras creaciones más dulces.  
+        <br><br>
+        Aquí no solo aprenderás sobre codificación… también descubrirás cómo cada proceso 
+        contribuye a que el sabor, la calidad y la magia de nuestros chocolates lleguen directo 
+        a tus manos.
+        <br><br>
+        ¡Explora, disfruta y déjate llevar por esta experiencia Wonka!
+    </p>
+
+    <img src="WhatsApp Image 2025-12-06 at 11.13.46 PM.jpeg"
+         style="
+            width: 100%;
+            height: 250px;
+            border-radius: 15px;
+            object-fit: cover;
+            margin-top: 10px;
+         ">
+</section>
+
+    <!-- CODIFICACIÓN -->
+    <section id="codificacion">
+        <h2>¿Por qué comprar nuestro chocolate Willy Wonka S.A.S?</h2>
+        <p>
+            <h5>🍫 1. Sabor auténtico e integral</h5>
+
+Nuestros chocolates están elaborados con ingredientes seleccionados que garantizan un sabor equilibrado, natural y delicioso. No es solo chocolate: es una experiencia sensorial completa.
+
+
+ </div>
+            </div>
+    <h5>🌟 2. Calidad que se siente en cada bocado</h5>
+
+Cuidamos cada etapa del proceso, desde la selección del cacao hasta el empaquetado. Esto asegura un producto fresco, consistente y con altos estándares de calidad.
+
+
+ </div>
+            </div>
+<h5>😊 3. Alegría inmediata para tus días</h5>
+
+Nuestro lema “El sabor integral que alegra tus días” no es solo una frase: es el efecto real que buscamos provocar en quienes disfrutan nuestros chocolates. Un detalle dulce que cambia tu estado de ánimo.
+
+ </div>
+            </div>
+<h5>♻️ 4. Compromiso con productos honestos y responsables</h5>
+
+Trabajamos con proveedores confiables, prácticas responsables y procesos que buscan minimizar el desperdicio y maximizar el valor para nuestros clientes.
+ </div>
+            </div>
+<h5>🎁 5. Perfecto para regalar, compartir o disfrutar solo</h5>
+
+Nuestros chocolates son versátiles: ideales para celebraciones, detalles corporativos, sorpresas especiales o simplemente para consentirte.
+ </div>
+            </div>
+<h5>💛 6. Marca con identidad, magia y emoción</h5>
+
+Willy Wonka S.A.S no solo vende chocolate, vende momentos, recuerdos y una esencia que conecta con tu lado más dulce y creativo.
+        </p>
+
+       </div>
+            </div>
+    </section>
+
+    <!-- PRODUCTOS CHOCOLATE -->
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+        <p>Estos son algunos de los productos estrella de Wonka Company.</p>
+
+        <div class="productos">
+
+            <!-- CARD 1 -->
+            <div class="card">
+                <img src="WhatsApp Image 2025-12-06 at 11.18.35 PM.jpeg" alt="Wonka Mixter">
+                <div class="card-content">
+                    <h3>Wonka Mixter</h3>
+                    <p>Chocolate de mesa sucedáneo con sabor suave y textura cremosa.</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card">
+                <img src="cho lopas.jpeg" alt="ChocoLoompas">
+                <div class="card-content">
+                    <h3>ChocoLoompas</h3>
+                    <p>Chocolatinas inspiradas en los Oompa Loompas, crocantes y deliciosas.</p>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card">
+                <img src="ñok.jpeg" alt="CharlieChok">
+                <div class="card-content">
+                    <h3>CharlieChok</h3>
+                    <p>Chocolate de mesa tradicional elaborado con cacao puro.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+       <!-- FICHAS TECNICAS-->
+    <section id="Fichas">
+        <h3>CharlieChok</h3>
+        <p>Esta es la ficha tecnica con todas las especificaciones del producto.</p>
+ <img src="ficha 1.jpeg" alt="Wonka Mixter">
+        <div class="fichas">
+        </div>
+            </div>
+
+             <section id="Fichas">
+        <h3>Wonka Mixter</h3>
+        <p>Esta es la ficha tecnica con todas las especificaciones del producto.</p>
+ <img src="ficha 2.jpeg" alt="Wonka Mixter">
+        <div class="fichas">
+
+       </div>
+            </div>
+
+               <section id="Fichas">
+        <h3>ChocoLoompas</h3>
+        <p>Esta es la ficha tecnica con todas las especificaciones del producto.</p>
+ <img src="ficha 3.jpeg" alt="Wonka Mixter">
+        <div class="fichas">
+
+    </section>
+
+    <!-- CÓDIGOS QR -->
+    <section id="qr">
+        <h2>Códigos QR y Barras</h2>
+        <p>
+            Todos los productos cuentan con un código QR generado en la plataforma TEC-IT, permitiendo su lectura 
+            mediante aplicaciones móviles y enviando los datos directamente a Excel para control de inventarios.
+        </p>
+
+        <img src="https://www.qrcode-monkey.com/img/default-preview-qr.svg" 
+             width="200" style="display:block; margin:auto;">
+    </section>
+
+    <h3>📞 Información de Contacto</h3>
+
+<h4>📍 Dirección:</h4>
+Carrera 5 No. 12C-40, Bogotá – Colombia
+
+<h4>📧 Correo electrónico:</h4>
+
+contacto@willywonka.com
+
+<h4>📱 Teléfono / WhatsApp:</h4>
++57 300 000 0000
+
+<h4>🕒 Horario de atención:</h4>
+
+Lunes a sábado: 8:00 a.m. – 6:00 p.m.
+Domingos y festivos: Cerrado
+
+<h4>🌐 Redes sociales:</h4>
+
+Instagram: @willywonkasas
+Facebook: Willy Wonka S.A.S
+
+    <footer>
+        © 2025 Wonka Company – Página Web Interactiva
+    </footer>
+
+</body>
+</html>
